@@ -1,0 +1,22 @@
+name: github actions
+
+on: 
+  pull_request: 
+    branches: 
+      - main
+    paths:
+      - '.github/workflows/test.yml'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: testing
+        run: echo "testing"
+  
+
+      
+      
+
+    
