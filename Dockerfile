@@ -7,6 +7,6 @@ WORKDIR /app
 # Step 3: Copy the source code into the container
 COPY . .
 
-# Step 4: Build the project using Maven(test)
+# Step 4: Build the project using Maven(t)
 RUN mvn clean install
 RUN mvn test && mvn verify
